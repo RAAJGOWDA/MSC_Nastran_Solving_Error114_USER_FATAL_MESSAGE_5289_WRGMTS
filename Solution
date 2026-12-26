@@ -1,1 +1,1 @@
-# MSC_Nastran_Solving_Error114
+Sol. There is a double-dependency issue with the RBE2 dependent nodes. Verify the FEM & fix the conflicting RBE2/SPC definitions and re-run the job.
